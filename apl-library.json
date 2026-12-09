@@ -1,20 +1,20 @@
 {
-  "name": "pywellgeo",
-  "package": "pywellgeo",
-  "version": "1.0.0",
-  "title": "مكتبة pywellgeo — مكتبة pywellgeo للغة APL للغة APL",
-  "description": "مكتبة pywellgeo للغة APL. كلمات عربية للغة APL تلف حزمة pywellgeo.",
-  "entry": "pywellgeo_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pywellgeo"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pywellgeo"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pywellgeo"
+ "name": "pywellgeo",
+ "package": "pywellgeo",
+ "version": "1.0.0",
+ "title": "مكتبة pywellgeo للغة APL",
+ "description": "مكتبة pywellgeo للغة APL. كلمات عربية للغة APL تلف حزمة pywellgeo.",
+ "entry": "pywellgeo_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pywellgeo"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pywellgeo"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pywellgeo"
 }
